@@ -5,10 +5,6 @@
   A practical, receive-only wireless diagnostics and learning project.
 </p>
 
-<p align="center">
-  <img src="assets/hardware-front.jpg" alt="Project hardware front view" width="420">
-</p>
-
 > **Important:** This is a passive monitoring and educational project. It does not jam, flood, deauthenticate, disrupt, or disconnect wireless devices. Use it only in environments where you are authorized to observe.
 
 ## Project overview
@@ -63,15 +59,7 @@ The repository is organized as a hardware-oriented project guide: component over
 
 ## Hardware gallery
 
-<p align="center">
-  <img src="assets/hardware-front.jpg" alt="Hardware front view" width="420">
-</p>
-<p align="center"><em>Front view — see the assets folder for available original project photos.</em></p>
-
-<p align="center">
-  <img src="assets/hardware-detail.jpg" alt="Hardware detail view" width="420">
-</p>
-<p align="center"><em>Detail view.</em></p>
+Hardware photographs will be added after the actual device images are supplied and checked. The gallery currently contains documentation notes only.
 
 > Photos document the hardware provided with this project. They are not a verified schematic or a substitute for checking the exact board revision and pin labels.
 
