@@ -1,10 +1,13 @@
 # Hardware gallery
 
-The images in this folder document the physical hardware supplied for this project.
+This folder is reserved for original photographs of the ESP32 BLE Guardian build.
 
-- `hardware-front.jpg` — front view
-- `hardware-detail.jpg` — detail view
+No image files are currently present. Add your own clear photos after confirming that they show the actual hardware:
+- Overall front view
+- Component close-up
+- Board underside / wiring view
+- Enclosure view, if applicable
 
-These photographs are visual references only. They do not establish a verified schematic, pin mapping, PCB dimensions, component values, or module compatibility. Please confirm those details against the exact hardware revision before assembly.
+Photos are visual references only. They do not establish a verified schematic, pin mapping, PCB dimensions, component values, or module compatibility. Confirm those details against the exact hardware revision before assembly.
 
-When adding new photos, use original images of your own build and remove visible personal information, serial numbers, or other identifiers.
+When adding photos, use original images of your own build and remove visible personal information, serial numbers, or other identifiers.
